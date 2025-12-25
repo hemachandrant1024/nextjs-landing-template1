@@ -1,0 +1,19 @@
+{
+  "hero": {
+    "title": "AI Generated Title",
+    "subtitle": "Generated subtitle",
+    "cta": "Get Started"
+  },
+  "features": [
+    "Fast",
+    "Reliable",
+    "Automated"
+  ],
+  "pricing": {
+    "enabled": false
+  },
+  "contact": {
+    "enabled": true,
+    "email": "hello@example.com"
+  }
+}
